@@ -59,7 +59,7 @@ Through academic, freelance, and internship projects, I've gained practical expe
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
+
 
 </div>
 
@@ -92,7 +92,6 @@ Through academic, freelance, and internship projects, I've gained practical expe
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 </div>
 
@@ -122,16 +121,6 @@ During my internship at Manahil Al Ilm, I contributed to **ScolarEasy**, a multi
 
 ---
 
-## 💼 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| **ScolarEasy** | Multi-tenant educational ERP SaaS | Django, DRF, Next.js, PostgreSQL |
-| **EduTrack** | School ERP for absence tracking and group rotation planning | Spring Boot, Next.js, PostgreSQL |
-| **Jardin Souss** | E-commerce and landscaping showcase platform | Spring Boot, Next.js, PostgreSQL |
-| **Explore Taroudant** | Tourism platform connecting tourists and local guides | Spring Boot, Next.js, MySQL |
-
----
 
 ## 🏆 Achievements
 
